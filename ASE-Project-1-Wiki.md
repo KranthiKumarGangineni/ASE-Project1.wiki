@@ -43,7 +43,7 @@ Professor : YugYung Lee
 `Contribution: `
 
 
-                                    _**Implementation using Android:**_
+ _**Implementation using Android:**_
 
 Created a Login, Register, Sopping Screens using Android.
 
