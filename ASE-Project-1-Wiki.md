@@ -43,11 +43,16 @@ Professor : YugYung Lee
 `Contribution: `
 
 
+**Detail Design of Features:**
+***
+
+**_1)WireFrames and Mockups_**
+
  _**Implementation using Android:**_
 
 Created a Login, Register, Sopping Screens using Android.
 
-**1) Login Screen-**
+**) Login Screen-**
 
 
 
