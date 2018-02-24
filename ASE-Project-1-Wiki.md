@@ -116,7 +116,7 @@ Validating for Empty, Invalid Credentials are done as above.
 **6) Validations for Registration Screen are done like below,**
 
 
-`public void registerUser(View view) {
+     `public void registerUser(View view) {
         // Do Basic Validations.
         System.out.println(registerFirstName.getText().toString() + "," + registerLastName.getText().toString() + "," +
                 registerEmail.getText().toString() + "," + registerPassword.getText().toString() + "," +
