@@ -9,7 +9,7 @@ Professor : YugYung Lee
 
 `Class Id : 6`
 
-`Contribution: `
+`Contribution: Mobile App Implementation, Creating Class Diagram, Wireframes and Mockups, Deploying App to mobile`
 
 **Team Member 2:**
 
@@ -19,7 +19,7 @@ Professor : YugYung Lee
 
 `Class Id : 14`
 
-`Contribution: `
+`Contribution: Mobile App Implementation, Wrote User Story 1, Deployment of App to Smartphone, Lookup for Services to Use`
 
 
 **Team member3:**
@@ -30,7 +30,7 @@ Professor : YugYung Lee
 
 `Mail ID: ssmbg@mail.umkc.edu`
 
-`Contribution: `
+`Contribution: Mobile App Implementation, Created Use Case Diagram, Deployment of App to Smartphone, Created Wireframes and Mockups`
 
 **Team member4:**
 
@@ -40,7 +40,7 @@ Professor : YugYung Lee
 
 `Mail ID: hgq2v@mail.umkc.edu`
 
-`Contribution: `
+`Contribution: Mobile App Implementation, Wrote Unit Testing Cases, Done Unit Testing in Emulator and Mobile, API search`
 
 ***
 **Implementation using Android:**
@@ -297,9 +297,13 @@ Other validations are done same as above and those worked fine.
 
 
 
+
 ***
 **Bibliography**
 ***
 
+https://www.tutorialspoint.com/android/android_login_screen.htm
+https://creately.com/app/
+http://api2.bigoven.com/
 
 
