@@ -248,4 +248,58 @@ Link with Full UserStory:
 Unit Testing is done in both Emulator and Android Mobile as well.
 
 
-https://github.com/KranthiKumarGangineni/ASE-Project1/tree/master/Project-Increment1/Documentation have all the Output Images of the Unit Testing done.
+***
+**Deployment**
+***
+
+**1) Deployment to Mobile,**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/RunningInSmartPhone.PNG)
+
+
+**Sample Deployment done on Android Mobile:**
+
+**LoginUI**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/MobileLoginUI.jpg)
+
+
+
+**RegisterUI***
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/MobileRegisterUI.jpg)
+
+
+Other validations are done same as above and those worked fine.
+
+
+**2) Issues Created/Closed**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/BoardsIssues.PNG)
+
+
+**3) ZenHub BurnDown chart for the Issues Created.**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/ZenHubReport.PNG)
+
+
+***
+**Project Management**
+***
+
+
+
+***
+**Bibliography**
+***
+
+
+
