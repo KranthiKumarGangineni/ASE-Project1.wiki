@@ -106,7 +106,49 @@ Validating for Empty, Invalid Credentials are done as above.
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/LoginInvalidCredentials.png)
 
 
+**5) On SignUp Click, Registration UI will be like below,**
 
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/RegisterUI.png)
+
+
+
+**6) Validations for Registration Screen are done like below,**
+
+
+`// On SignUp Click
+    public void registerUser(View view) {
+        // Do Basic Validations.
+        System.out.println(registerFirstName.getText().toString() + "," + registerLastName.getText().toString() + "," +
+                registerEmail.getText().toString() + "," + registerPassword.getText().toString() + "," +
+                registerConfirmPassword.getText().toString());
+        if (!(returnValidationForField(registerFirstName)
+                && returnValidationForField(registerLastName)
+                && returnValidationForField(registerEmail)
+                && returnValidationForField(registerPassword)
+                && returnValidationForField(registerConfirmPassword))) {
+            displayText.setText("Please fill all the fields,Fields cannot be empty");
+            displayText.setVisibility(View.VISIBLE);
+        } else if (!registerPassword.getText().toString().equals(registerConfirmPassword.getText().toString())) {
+            displayText.setText("Password & Confirm passwords should match");
+            displayText.setVisibility(View.VISIBLE);
+        } else if (!Pattern.matches(EMAIL_PATTERN, registerEmail.getText().toString())) {
+            displayText.setText("Please enter Valid Email,Ex: Kranthi@gmail.com");
+            displayText.setVisibility(View.VISIBLE);
+        } else {
+            // Setting Successful Message
+            displayText.setText("You '" + registerEmail.getText().toString() + "' have successfully signed up, LOGIN to continue");
+            displayText.setVisibility(View.VISIBLE);
+        }
+    }
+
+    // Common Method for Checking Not Null, StringUtils Empty
+    private boolean returnValidationForField(EditText text) {
+        if (text != null && StringUtils.isNotBlank(text.getText().toString())) {
+            return true;
+        }
+        return false;
+    }`
 
 
 
