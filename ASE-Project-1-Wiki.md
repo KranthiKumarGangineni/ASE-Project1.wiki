@@ -56,6 +56,32 @@ Login Activity is Created -> Added Background Images, Developed UI for Login Scr
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/LoginUI.png)
 
 
+**2) Validations for Login Screen,**
+
+`    // OnClick of Login`
+    `public void login(View view) {`
+        `// Basic Validations.`
+        `if (!(returnValidationForField(loginEmail) && returnValidationForField(loginPassword))) {`
+            `errorText.setText("Fields cannot be empty");`
+            `errorText.setVisibility(View.VISIBLE);`
+        `} else if (!(loginEmail.getText().toString().equalsIgnoreCase("Kranthi") && loginPassword.getText().toString().equals("krithika"))) {`
+            `errorText.setText("Invalid Credentials, Please try with Valid Ones");`
+            `errorText.setVisibility(View.VISIBLE);`
+        `} else {`
+            `Intent pageRedirect = new Intent(LoginScreen.this, ShoppingScreen.class);`
+            `startActivity(pageRedirect);`
+        `}`
+    `}`
+
+    `// Common Method for Checking Not Null, StringUtils Empty`
+    `private boolean returnValidationForField(EditText text) {`
+        `if (text != null && StringUtils.isNotBlank(text.getText().toString())) {`
+            `return true;`
+        `}`
+        `return false;`
+    `}`
+
+
 
 
 
