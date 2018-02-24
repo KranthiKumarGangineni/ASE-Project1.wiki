@@ -150,5 +150,47 @@ Validating for Empty, Invalid Credentials are done as above.
     }`
 
 
+**7) Error Scenarios for above Code are shown Below,**
+
+**Empty Fields**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/RegisterEmptyFields.png)
+
+
+**Invalid Email Format**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/EmailValidation.png)
+
+
+**Passwords Mismatch**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/RegPasswordMismatch.png)
+
+
+**8) On Successful Registration,**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/MobileSuccessfulReg.jpg)
+
+
+
+_9) On Click of LOGIN in Register Screen, Navigation will lead to Login Page again._
+
+
+**10) On Successful Login, Shopping UI will be displayed like below.**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/ShoppingUI.png)
+
+
+**11) On LogOut Click, again LogIn screen will be displayed.**
+
 
 
