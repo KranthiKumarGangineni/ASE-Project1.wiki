@@ -198,31 +198,25 @@ _9) On Click of LOGIN in Register Screen, Navigation will lead to Login Page aga
 _**Detail Design of Features (using tools)**_
 ***
 
-**1) Wireframes,**
+**1) Wireframes and Mockup,**
 
 
-![]()
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/WireFramesMockup.PNG)
 
 
-**2) MockUp**
-
-
-![]()
-
-
-**3) Class Diagram for the App**
+**2) Class Diagram for the App**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/ClassDiagram.png)
 
 
-**4) User Story for Login/Register UI**
+**3) User Story for Login/Register UI**
 Link with Full UserStory: 
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/UserStory.PNG)
 
 
-**5) Use Case for Increment1**
+**4) Use Case for Increment1**
 
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/UseCase1.png)
@@ -296,8 +290,11 @@ Other validations are done same as above and those worked fine.
 **Project Management**
 ***
 
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/ContributorsChart.PNG)
 
 
+
+Detailed Contribution are mentioned at the Top of the WIKI.
 
 ***
 **Bibliography**
@@ -305,6 +302,13 @@ Other validations are done same as above and those worked fine.
 
 https://www.tutorialspoint.com/android/android_login_screen.htm
 https://creately.com/app/
-http://api2.bigoven.com/
+http://www.yodiz.com/blog/writing-user-stories-examples-and-templates-in-agile-methodologies/
 
+
+***
+**RESTFul API/Services**
+
+http://api2.bigoven.com/ 
+http://developer.groceryserver.com/ 
+http://www.programmableweb.com/api/smartpea-grocery/ 
 
