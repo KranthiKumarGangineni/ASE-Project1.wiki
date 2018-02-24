@@ -58,7 +58,7 @@ Login Activity is Created -> Added Background Images, Developed UI for Login Scr
 
 **2) Validations for Login Screen,**
 
-`    // OnClick of Login`
+
     `public void login(View view) {`
         `// Basic Validations.`
         `if (!(returnValidationForField(loginEmail) && returnValidationForField(loginPassword))) {`
@@ -73,13 +73,12 @@ Login Activity is Created -> Added Background Images, Developed UI for Login Scr
         `}`
     `}`
 
-    `// Common Method for Checking Not Null, StringUtils Empty`
-    `private boolean returnValidationForField(EditText text) {`
-        `if (text != null && StringUtils.isNotBlank(text.getText().toString())) {`
-            `return true;`
-        `}`
-        `return false;`
-    `}`
+    private boolean returnValidationForField(EditText text) {
+        if (text != null && StringUtils.isNotBlank(text.getText().toString())) {
+            return true;
+        }
+        return false;
+    }
 
 
 
