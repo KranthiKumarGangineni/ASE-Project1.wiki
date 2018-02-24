@@ -43,19 +43,20 @@ Professor : YugYung Lee
 `Contribution: `
 
 ***
-**Detail Design of Features:**
+**Implementation using Android:**
 ***
 
-**_1)WireFrames and Mockups_**
+Created a Login, Register, Shopping Screens using Android.
+
+**1) Login Screen-**
+
+Login Activity is Created -> Added Background Images, Developed UI for Login Screen like below with Validations,
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/LoginUI.png)
 
 
 
-
- _**Implementation using Android:**_
-
-Created a Login, Register, Sopping Screens using Android.
-
-**) Login Screen-**
 
 
 
