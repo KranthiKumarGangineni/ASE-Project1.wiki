@@ -193,4 +193,12 @@ _9) On Click of LOGIN in Register Screen, Navigation will lead to Login Page aga
 **11) On LogOut Click, again LogIn screen will be displayed.**
 
 
+***
+_**Detail Design of Features (using tools)**_
+***
+
+
+**3) Class Diagram for the App**
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/ClassDiagram.png)
 
