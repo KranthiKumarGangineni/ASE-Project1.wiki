@@ -83,6 +83,12 @@ Login Activity is Created -> Added Background Images, Developed UI for Login Scr
     }`
 
 
+Validating for Empty, Invalid Credentials are done as above.
+
+**3) Adding Required Jar for StringUtils Jar mentioned above.**
+
+
+`compile 'org.apache.commons:commons-lang3:3.6'`
 
 
 
