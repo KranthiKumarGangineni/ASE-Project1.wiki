@@ -91,6 +91,22 @@ Validating for Empty, Invalid Credentials are done as above.
 `compile 'org.apache.commons:commons-lang3:3.6'`
 
 
+**4) If Fields are empty or Login Credentials are Invalid, Error scenarios will be like below, Invisible Error Text will be displayed if any error in Login Screen.**
+
+**Fields Empty:**
+***
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/LoginFieldsEmptyError.png)
+
+
+**Invalid Credentials:**
+***
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment1/Documentation/LoginInvalidCredentials.png)
+
+
+
 
 
 
