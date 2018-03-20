@@ -61,16 +61,20 @@ chicken related items user needs to select non-vegetarian category and can check
 related items.
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225808.jpg)
 
-2. **Shopping page**             
-                      
+On click on Recipe Source the following page is displayed
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225818.jpg)
+            
+2. **Recipe page**                                 
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225932.jpg)
 
-3. **Recipe page**                                 
-
-
-4. **Map page**                             
+3. **Map page**                             
 Map page allows the users to select a nearest supermarket based upon the current location.
 
 Please find the screen shot below.
+
+4.**Update page**
+On click of update profile on shopping screen the following page is displayed
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225952.jpg)
 
 ***
 **Existing Services/REST API**                                               
