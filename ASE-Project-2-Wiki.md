@@ -20,7 +20,7 @@ Mail Id: lkbqc@mail.umkc.edu
 
 Class Id : 14
 
-Contribution: Mobile App Implementation, Show recipe page, usecase diagram
+Contribution: Mobile App Implementation, Show recipe page, usecase diagram, Deploying App to mobile
 
 Team member3:
 
@@ -48,7 +48,11 @@ Project Increment Phase 2
 
 Created a recipe page, shopping page, showrecipes page
 
-1. Show recipe page
+1. **Show recipe page**
+  We have created three different categories namely that will be displayed in the homepage
+* Vegetarian
+* Non-Vegetarian
+* Others
 
 2. Shopping page
 
@@ -57,8 +61,10 @@ Created a recipe page, shopping page, showrecipes page
 4. Map page
 
 ***
-Project Management
+Issues Created/Closed
+
 ***
+Project Management
 
 ***
 Bibliography
