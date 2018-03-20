@@ -54,6 +54,7 @@ Created a recipe page, shopping page, showrecipes page, map page
 * Non-Vegetarian
 * Others
 
+
 Under which respective items will be displayed basing on the categories, for suppose in order to get the
 chicken related items user needs to select non-vegetarian category and can check for the chicken
 related items.
