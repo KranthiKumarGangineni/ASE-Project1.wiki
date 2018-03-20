@@ -1,6 +1,6 @@
 Professor : YugYung Lee
 
-WIKI Link: https://github.com/KranthiKumarGangineni/ASE-Project1/wiki/ASE-Project-1-Wiki
+WIKI Link: https://github.com/KranthiKumarGangineni/ASE-Project1/wiki/ASE-Project-2-Wiki
 
 Team Member 1:
 
@@ -41,3 +41,20 @@ Class ID : 5
 Mail ID: hgq2v@mail.umkc.edu
 
 Contribution: Mobile App Implementation, Wrote Unit Testing Cases, Done Unit Testing in Emulator and Mobile, API search
+
+***
+Project Increment Phase 2
+***
+
+Created a recipe page, shopping page, showrecipes page
+
+1. Show recipe page
+
+2. Shopping page
+
+3. Recipe page
+
+4. Map page
+
+References 
+
