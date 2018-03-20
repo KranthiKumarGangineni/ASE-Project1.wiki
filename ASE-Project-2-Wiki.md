@@ -46,22 +46,45 @@ Contribution: Mobile App Implementation, Map page, Wrote Unit Testing Cases, Don
 Project Increment Phase 2
 ***
 
-Created a recipe page, shopping page, showrecipes page
+Created a recipe page, shopping page, showrecipes page, map page
 
-1. **Show recipe page**
+1. **Show recipe page**                               
   We have created three different categories namely that will be displayed in the homepage
 * Vegetarian
 * Non-Vegetarian
 * Others
 
-2. Shopping page
+Under which respective items will be displayed basing on the categories, for suppose in order to get the
+chicken related items user needs to select non-vegetarian category and can check for the chicken
+related items.
 
-3. Recipe page
+2. Shopping page                               
 
-4. Map page
+3. Recipe page                                 
+
+
+4. Map page                             
+Map page allows the users to select a nearest supermarket based upon the current location.
+
+Please find the screen shot below.
 
 ***
-Issues Created/Closed
+*Existing Services/REST API*                                               
+*Edamam API:*                                                 
+https://api.edamam.com/search?q=&quot; + recipeInput + &quot;&amp;app_id=0da1fc3a&quot;
++&quot;&amp;app_key=1e189e176e3f058fab55715279137a81&amp;from=0&amp;to=10
+
+*Four Square API:*                                             
+https://api.foursquare.com/v2/venues/search?client_id=L4T1TGLT2ZW1C2LGBQREAG3NR5SKTFNKSZLK
+F33EA4MSIP2Z&amp;client_secret=RBYSK0MNC53HECMIX1OCXCH02HGKWUYELKS1QNPVHAILKLHE&amp;v=2018
+0223&amp;limit=5&amp;ll=&#39;+ this.lat+&#39;,&#39;+this.lng+&#39;&amp;query=super market
+
+***
+*Class diagram*
+*user stories*
+*use case diagram*
+***
+Issues Created/Closed                                                        
 
 ***
 Project Management
