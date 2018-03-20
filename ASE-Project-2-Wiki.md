@@ -102,12 +102,17 @@ F33EA4MSIP2Z&amp;client_secret=RBYSK0MNC53HECMIX1OCXCH02HGKWUYELKS1QNPVHAILKLHE&
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Testresults-1.png)
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Testresults-2.png)
 ***
-**Issues Created/Closed**                                                        
+**Performance Testing**                                                        
+**Login screen performance**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/LoginScreenPerformance.PNG)
 
-***
-**Project Management**
+**Recipe screen performance**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/RecipePerformance.PNG)
 
 ***
 **Bibliography**
- 
+https://www.tutorialspoint.com/android/android_login_screen.htm
+https://creately.com/app/
+http://www.yodiz.com/blog/writing-user-stories-examples-and-templates-in-agile-methodologies/
+
 ***
