@@ -80,9 +80,12 @@ F33EA4MSIP2Z&amp;client_secret=RBYSK0MNC53HECMIX1OCXCH02HGKWUYELKS1QNPVHAILKLHE&
 0223&amp;limit=5&amp;ll=&#39;+ this.lat+&#39;,&#39;+this.lng+&#39;&amp;query=super market
 
 ***
-*Class diagram*
-*user stories*
+*Class diagram*                       
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/UserStory2%20ClassDiagram.png)
+*user stories*                      
+ ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Userstory.PNG)         
 *use case diagram*
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/UserStory2%20UseCase.png)
 ***
 Issues Created/Closed                                                        
 
