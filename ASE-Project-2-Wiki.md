@@ -54,28 +54,28 @@ Created a recipe page, shopping page, showrecipes page, map page
 * Non-Vegetarian
 * Others
 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225756.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225756.jpg)
 
 Under which respective items will be displayed basing on the categories, for suppose in order to get the
 chicken related items user needs to select non-vegetarian category and can check for the chicken
 related items.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225808.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225808.jpg)
 
 On click on Recipe Source the following page is displayed
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225818.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225818.jpg)
             
 2. **Recipe page**                                 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225932.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225932.jpg)
 
 3. **Map page**                             
 Map page allows the users to select a nearest supermarket based upon the current location.
 
 Please find the screen shot below.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/map.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/map.jpg)
 
 4.**Update page**
 On click of update profile on shopping screen the following page is displayed
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225952.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225952.jpg)
 
 ***
 **Existing Services/REST API**                                               
@@ -90,24 +90,24 @@ F33EA4MSIP2Z&amp;client_secret=RBYSK0MNC53HECMIX1OCXCH02HGKWUYELKS1QNPVHAILKLHE&
 
 ***
 **Class diagram**                       
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/UserStory2%20ClassDiagram.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/UserStory2%20ClassDiagram.png)
 **user stories**                                                                   
- ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Userstory.PNG)         
+ ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Userstory.PNG)         
 **use case diagram**                                               
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/UserStory2%20UseCase.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/UserStory2%20UseCase.png)
 **Unit testing**
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Unittesting.png)
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Unittesting-2.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Unittesting.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Unittesting-2.png)
 **Test results**
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Testresults-1.png)
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Testresults-2.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Testresults-1.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Testresults-2.png)
 ***
 **Performance Testing**                                                        
 **Login screen performance**
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/LoginScreenPerformance.PNG)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/LoginScreenPerformance.PNG)
 
 **Recipe screen performance**
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/RecipePerformance.PNG)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/RecipePerformance.PNG)
 
 ***
 **Bibliography**
