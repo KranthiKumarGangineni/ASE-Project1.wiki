@@ -71,7 +71,7 @@ On click on Recipe Source the following page is displayed
 Map page allows the users to select a nearest supermarket based upon the current location.
 
 Please find the screen shot below.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/2018-03-19-PHOTO-00000232.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/map.jpg)
 
 4.**Update page**
 On click of update profile on shopping screen the following page is displayed
