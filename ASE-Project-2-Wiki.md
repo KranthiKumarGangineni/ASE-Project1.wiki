@@ -54,12 +54,15 @@ Created a recipe page, shopping page, showrecipes page, map page
 * Non-Vegetarian
 * Others
 
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225756.jpg)
 
 Under which respective items will be displayed basing on the categories, for suppose in order to get the
 chicken related items user needs to select non-vegetarian category and can check for the chicken
 related items.
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/project%20increment%202/Documentation/Screenshot_20180319-225808.jpg)
 
-2. **Shopping page**                               
+2. **Shopping page**             
+                      
 
 3. **Recipe page**                                 
 
