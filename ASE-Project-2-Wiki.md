@@ -54,28 +54,28 @@ Created a recipe page, shopping page, showrecipes page, map page
 * Non-Vegetarian
 * Others
 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225756.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MainUI.jpg)
 
 Under which respective items will be displayed basing on the categories, for suppose in order to get the
 chicken related items user needs to select non-vegetarian category and can check for the chicken
 related items.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225808.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/SelectRecipe.jpg)
 
 On click on Recipe Source the following page is displayed
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225818.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/SourceClick.jpg)
             
 2. **Recipe page**                                 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225932.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapButton.jpg)
 
 3. **Map page**                             
 Map page allows the users to select a nearest supermarket based upon the current location.
 
 Please find the screen shot below.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/map.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapCurrentLocWith10SuperMarkets.jpg)
 
 4.**Update page**
 On click of update profile on shopping screen the following page is displayed
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/Screenshot_20180319-225952.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/UpdateProfileFromShoppingShowRecipeScreens.jpg)
 
 ***
 **Existing Services/REST API**                                               
