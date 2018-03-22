@@ -118,6 +118,12 @@ F33EA4MSIP2Z&amp;client_secret=RBYSK0MNC53HECMIX1OCXCH02HGKWUYELKS1QNPVHAILKLHE&
 **Recipe screen performance**
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/RecipePerformance.PNG)
 
+**Shopping screen performance**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/ShoppingScreenPerformance.PNG)
+
+**Show recipe screen performance**                                          
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/ShowRecipeScreenPerformance.PNG)
+
 ***
 **Bibliography**
 https://www.tutorialspoint.com/android/android_login_screen.htm
