@@ -70,6 +70,26 @@ On click on Recipe Source the following page is displayed
 onClick of rating bars the user can rate the recipe, the user can view the rating when ever he logs in as the data is stored in the database.
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/RatingsBar.jpg)
 
+Code snippet:
+`public boolean insertRecipeRating(String emailId,String recipeName, String sourceName, String rating) {
+        SQLiteDatabase db = this.getWritableDatabase();
+        ContentValues contentValues = new ContentValues();
+        contentValues.put(RECIPE_RATING_COLUMN_1,recipeName);
+        contentValues.put(RECIPE_RATING_COLUMN_2,sourceName);
+        contentValues.put(RECIPE_RATING_COLUMN_3,emailId);
+        contentValues.put(RECIPE_RATING_COLUMN_4,rating);
+        // Inserting the Data, Return Type will be 'long'
+        long result = db.insert(RECIPE_RATING_TABLE_NAME,null ,contentValues);
+        if(result == -1) {
+            //f Insert haven't happened properly, it will return a "long" value '-1'
+            // as Output
+            return false;
+        }
+        else {
+            // If Insertion is Successful
+            return true;
+        }
+    }`
 3. **Map page**                             
 Map page allows the users to select a nearest supermarket based upon the current location.
 
