@@ -59,7 +59,97 @@ Created a recipe page, shopping page, showrecipes page, map page
 Under which respective items will be displayed basing on the categories, for suppose in order to get the
 chicken related items user needs to select non-vegetarian category and can check for the chicken
 related items.
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/SelectRecipe.jpg)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/SelectRecipe.jpg)'
+
+
+
+` // API call to get Recipes
+    private void getRecipeDetails(String selectedRecipe) {
+        // API Service
+        String getURL = "https://api.edamam.com/search?q=" + selectedRecipe + "&app_id=0da1fc3a" +
+                "&app_key=1e189e176e3f058fab55715279137a81&from=0&to=10";
+        OkHttpClient client = new OkHttpClient();
+        try {
+            Request request = new Request.Builder()
+                    .url(getURL)
+                    .build();
+            client.newCall(request).enqueue(new Callback() {
+                @Override
+                public void onFailure(Call call, IOException e) {
+                    System.out.println(e.getMessage());
+                }
+
+                @Override
+                public void onResponse(Call call, Response response) throws IOException {
+                    final JSONObject jsonResult;
+                    final String result = response.body().string();
+                    try {
+                        jsonResult = new JSONObject(result);
+                        JSONArray convertedTextArray = jsonResult.getJSONArray("hits");
+                        for(int itr = 0;itr<convertedTextArray.length();itr++){
+                            JSONObject recipeHitsObj = convertedTextArray.getJSONObject(itr);
+
+                            final JSONObject recipeObj = recipeHitsObj.getJSONObject("recipe");
+                            final String recipeImageUrl = recipeObj.getString("image");
+                            final Bitmap bitmap = BitmapFactory.decodeStream((InputStream)new URL(recipeImageUrl).getContent());
+                            final String recipeName = recipeObj.getString("label");
+                            final String recipeSource = recipeObj.getString("source");
+                            final String recipeSourceURL = recipeObj.getString("url");
+                            final Double peopleRecipeServes = (Double) recipeObj.get("yield");
+                            final Double calories = (Double) recipeObj.get("calories");
+
+                            System.out.println(recipeImageUrl);
+                            final int iteratingInt = itr+1;
+
+                            runOnUiThread(new Runnable() {
+                                @Override
+                                public void run() {
+                                   /* ImageView image = new ImageView(getApplicationContext());
+                                    image.setImageBitmap(bitmap);
+                                    image.setPadding(0,0,0,20);
+                                    shoppingLinear.addView(image);*/
+
+                                   /*LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(shoppinglayout.getLayoutParams());
+                                    TextView textView = new TextView(getApplicationContext());
+                                    Drawable imgDrawable = new BitmapDrawable(bitmap);
+                                    imgDrawable.setBounds(0, 0, bitmap.getWidth(), bitmap.getHeight());
+                                    textView.setCompoundDrawables(null, imgDrawable , null, null);
+                                    textView.setText(recipeName);
+                                    textView.setTextColor(Color.parseColor("#FFBDBDBD"));
+                                    shoppingLinear.addView(textView);*/
+
+                                   System.out.println(recipeImageUrl);
+                                    TextView txtView = findViewById(R.id.textView+iteratingInt);
+                                    txtView.setText(Html.fromHtml("<strong>"+recipeName+"</strong><br/><br/>"));
+                                    BitmapDrawable drawableLeft = new BitmapDrawable(getResources(), bitmap);
+                                    txtView.setCompoundDrawablesWithIntrinsicBounds(drawableLeft, null, null, null);
+                                    String linkText = "Recipe Source : <a href='"+recipeSourceURL+"'>"+recipeSource+"</a>";
+                                    txtView.append(Html.fromHtml(linkText));
+                                    txtView.setMovementMethod(LinkMovementMethod.getInstance());
+                                    txtView.setVisibility(View.VISIBLE);
+
+                                    txtView.setOnClickListener(new View.OnClickListener(){
+                                        public void onClick(View v){
+                                            Intent intent = new Intent(ShoppingScreen.this, RecipeScreen.class);
+                                            try {
+                                                Recipe recipe = new Recipe();
+                                                recipe.setEmailId(emailId);
+                                                recipe.setSourceName(recipeSource);
+                                                recipe.setSourceURL(recipeSourceURL);
+                                                recipe.setRecipeName(recipeName);
+                                                recipe.setIngredientsArray((JSONArray) recipeObj.get("ingredientLines"));
+                                                recipe.setBitmap(bitmap);
+                                                recipe.setPeopleServes((int)Math.round(peopleRecipeServes));
+                                                recipe.setCaloriePerServing((int)Math.round(calories/peopleRecipeServes));
+                                                intent.putExtra("recipeObj", recipe);
+                                            }catch (JSONException e){
+                                                e.printStackTrace();
+                                            }
+                                            startActivity(intent);
+                                        }
+                                    });`
+
+
 
 On click on Recipe Source the following page is displayed
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/SourceClick.jpg)
@@ -102,6 +192,56 @@ onClick on the marker of the nearest store, the marker displays the store name a
 
 On click on the store, we go to the navigation page.
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapNavigationClick.jpg)
+
+
+` // Four Square API to fetch Nearby Locations`
+            `String fourSquareURL = "https://api.foursquare.com/v2/venues/search?client_id=XUE5OHFJNUDACMIFWVF5XMCUFUKPSWXTBBTSO1PHBFL0BGDK&" +`
+                    `"client_secret=Z0RUZIJ4W5M3YLFHDQRL1VL2WQWDJHYSPJKXO2SKFALLHU0U&v=20180223" +`
+                    `"&limit=10&query=supermarket&ll="+myLocation.getLatitude()+","+myLocation.getLongitude();`
+            `OkHttpClient client = new OkHttpClient();`
+            `try {`
+                `Request request = new Request.Builder()`
+                        `.url(fourSquareURL)`
+                        `.build();`
+                `client.newCall(request).enqueue(new Callback() {`
+                    `@Override`
+                    `public void onFailure(Call call, IOException e) {`
+                        `System.out.println(e.getMessage());`
+                    `}`
+
+                    `@Override`
+                    `public void onResponse(Call call, Response response) throws IOException {`
+                        `final JSONObject jsonResult;`
+                        `final String result = response.body().string();`
+                        `try {`
+                            `jsonResult = new JSONObject(result);`
+                            `JSONObject responseObj = jsonResult.getJSONObject("response");`
+                            `JSONArray venuesArray = responseObj.getJSONArray("venues");`
+
+                            `for(int itr = 0;itr<venuesArray.length();itr++){`
+                                `JSONObject venueObj = venuesArray.getJSONObject(itr);`
+
+                                `String venueName = venueObj.getString("name");`
+                                `double venueLat = venueObj.getJSONObject("location").getDouble("lat");`
+                                `double venueLong = venueObj.getJSONObject("location").getDouble("lng");`
+
+                                `System.out.println(venueName+","+venueLat+","+venueLong);`
+
+                                `// Latitude, Longitude setting in LatLng Class.`
+                                `LatLng userLocation = new LatLng(venueLat, venueLong);`
+
+                                `// Creating Marker with userLocation and a Title.`
+                                `final MarkerOptions currentLocationMarker = new MarkerOptions()`
+                                        `.position(userLocation)`
+                                        `.title(venueName);`
+
+                                `runOnUiThread(new Runnable() {`
+                                    `@Override`
+                                    `public void run() {`
+                                        `// Always show the Marker by using Show Info Window`
+                                        `mMap.addMarker(currentLocationMarker);`
+                                    `}`
+                                `});`
 
 4.**Update page**
 On click of update profile on shopping screen the following page is displayed
