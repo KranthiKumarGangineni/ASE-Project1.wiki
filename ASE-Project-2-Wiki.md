@@ -67,6 +67,9 @@ On click on Recipe Source the following page is displayed
 2. **Recipe page**                                 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapButton.jpg)
 
+onClick of rating bars the user can rate the recipe, the user can view the rating when ever he logs in as the data is stored in the database.
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/RatingsBar.jpg)
+
 3. **Map page**                             
 Map page allows the users to select a nearest supermarket based upon the current location.
 
