@@ -73,6 +73,12 @@ Map page allows the users to select a nearest supermarket based upon the current
 Please find the screen shot below.
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapCurrentLocWith10SuperMarkets.jpg)
 
+onClick on the marker of the nearest store, the marker displays the store name as shown below
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapPointingMarketOnClick.jpg)
+
+On click on the store, we go to the navigation page.
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/MapNavigationClick.jpg)
+
 4.**Update page**
 On click of update profile on shopping screen the following page is displayed
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment2/Documentation/UpdateProfileFromShoppingShowRecipeScreens.jpg)
