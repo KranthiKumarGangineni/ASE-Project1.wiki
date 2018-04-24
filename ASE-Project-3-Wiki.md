@@ -48,12 +48,11 @@ Project Increment Phase 3
 ***
 
 Added the below described features:                                                                           
-1.Accomplished with AR implementation part.                                                                     
-3D Display of the ingredients for a recipe named Smoothie are displayed using Unity Tool.                                
+1.Accomplished with AR implementation part. 3D Display of the ingredients for a recipe named Smoothie are displayed using Unity Tool.                                
 
 2.As a part of interaction through social networking, we have used twitter search API. This was achieved by following the below pattern                                                                                 
-a. Interaction with twitter                                                                                  
-b. Using of Twitter search API to fetch the popular tweets for the hashtag (Recipe name like #smoothie)
+     a. Interaction with twitter                                                                                  
+     b. Using of Twitter search API to fetch the popular tweets for the hashtag (Recipe name like #smoothie)
 **Unity tool for AR implementation:**                                                                                                                                      
 Unity tool is used for the displaying of the 3D objects for the ingredients present in any of the recipe.
 
