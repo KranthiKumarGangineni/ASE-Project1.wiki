@@ -52,7 +52,8 @@ Added the below described features:
 
 2.As a part of interaction through social networking, we have used twitter search API. This was achieved by following the below pattern                                                                                 
      a. Interaction with twitter                                                                                  
-     b. Using of Twitter search API to fetch the popular tweets for the hashtag (Recipe name like #smoothie)               
+     b. Using of Twitter search API to fetch the popular tweets for the hashtag (Recipe name like #smoothie)              
+           
 **Unity tool for AR implementation:**                                                                                                                                                                                                  
 Unity tool is used for the displaying of the 3D objects for the ingredients present in any of the recipe.
 
@@ -63,8 +64,34 @@ https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-twe
 We have installed unity and appened 3D images in AR Camera and ImageTarget folder. Appened apple, yogurt, banana images in to a bowl.                                                                       
 The bowl images is downloaded from vuforia. Vuforia Developers portal is the site where we stored the database and a target. In the project the target is bowl.                                              
 
-Please find the screen shots below:                                                   
-**Target image**                                                          
+Please find the screen shots below:                                                                                                                 
+**Target image**                                                                       
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/bowl.jpg)
+
+**Licence Manager**                                                                         
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/licence%20manager.png)
+
+**Target manager**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Target%20manager.png)
+
+**Task manager**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Task%20manager.png)
+
+**Bowl object points**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/bowl%20object%20points.png)
+
+**Unity screenshots:**
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/templete%20import.png)
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/unity%20coordinate.png)
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/unity%20output.png)
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Build%20screen.png)
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/project%20folder.png)
+
+**Twitter Trends Screen shots:**
 
 
 **Bibliography:**                                                                               
