@@ -97,12 +97,12 @@ In this, we will be interacting with Twitter to put up a search based on Dish Na
 
 **Created a new Application in Twitter**
 
-![]()
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/TwitterKeys.PNG)
 
 
 **Generated Access Tokens and Secrets**
 
-![]()
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/TwitterAccessToken.PNG)
 
 
 **From Code perspective, we will be adding below required libraries in Project**
@@ -110,6 +110,34 @@ In this, we will be interacting with Twitter to put up a search based on Dish Na
 `compile 'org.twitter4j:twitter4j-core:4.0.2'`
 `compile 'com.twitter.sdk.android:twitter:3.1.1'`
 `compile 'com.twitter.sdk.android:twitter-core:3.1.1'`
+
+**To Access Twitter added Code to set our Access and Consumer Token's and Secrets.**
+
+`ConfigurationBuilder configurationBuilder = new ConfigurationBuilder();`
+            `configurationBuilder.setDebugEnabled(true).setOAuthConsumerKey("rp0v0X6R57uNLHo8zH2UAhN71").`
+                    `setOAuthConsumerSecret("B8FmARiycq0UqR1bV9ZNS1sIbTOmVXctxPNEHt6G79LwRD1myQ")`
+                    `.setOAuthAccessToken("968744935993364486-4jdDSWRTey9tN8t0LGH5vlfFNs3tvOD").`
+                    `setOAuthAccessTokenSecret("LYOxuwdxcEBEyL3FWtbrbiqIvhdNc0GRunh6UGlrJx1mW");`
+
+
+
+**We are using "TwitterFactory" to fetch the tweets by querying with the Recipe name like below,**
+
+
+`Query query = new Query("#"+ StringUtils.normalizeSpace(recipe.getRecipeName()));`
+
+_Note: StringUtils.normalizeSpace will remove spaces in the Input String if present._
+
+
+**Then, we will be fetching the tweets and iterating them to set those into 'TextView' in Recipe Screen**
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/TweetsIteration.PNG)
+
+
+**Screen will look like below once we click on the Dish**
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/TwitterTags.PNG)
+
 
 **Bibliography:**                                                                               
 https://www.youtube.com/watch?v=WdfStRynCLw                                                   
