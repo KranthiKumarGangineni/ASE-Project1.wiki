@@ -91,8 +91,25 @@ Please find the screen shots below:
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/project%20folder.png)
 
-**Twitter Trends Screen shots:**
+**Twitter Hashtags**
 
+In this, we will be interacting with Twitter to put up a search based on Dish Name and show 5 HashTags details regarding that search.
+
+**Created a new Application in Twitter**
+
+![]()
+
+
+**Generated Access Tokens and Secrets**
+
+![]()
+
+
+**From Code perspective, we will be adding below required libraries in Project**
+
+`compile 'org.twitter4j:twitter4j-core:4.0.2'`
+`compile 'com.twitter.sdk.android:twitter:3.1.1'`
+`compile 'com.twitter.sdk.android:twitter-core:3.1.1'`
 
 **Bibliography:**                                                                               
 https://www.youtube.com/watch?v=WdfStRynCLw                                                   
