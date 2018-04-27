@@ -90,6 +90,20 @@ Please find the screen shots below:
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/build%20preferences.png)
 
+
+**Once unity configurations are done, we will be copying AndroidManifest.xml of our Project to Unity and we will be exporting the Project by clicking Export button in below Screenshot**
+
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Exporting.PNG)
+
+
+**Once export is done, folder structure will be like below**
+
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/ExportedFolderStructure.PNG)
+
+
+
+
 We have created a button once the recipe details are displayed in the application as shown below:
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/AR%20button%20screenshot.jpg)
 
