@@ -88,7 +88,7 @@ Please find the screen shots below:
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/unity%20output%202.PNG)
 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Build%20screen.png)
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/build%20preferences.png)
 
 We have created a button once the recipe details are displayed in the application as shown below:
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/AR%20button%20screenshot.jpg)
