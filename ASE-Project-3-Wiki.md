@@ -85,7 +85,6 @@ Please find the screen shots below:
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/unity%20coordinate.png)
 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/unity%20output.png)
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Build%20screen.png)
 
