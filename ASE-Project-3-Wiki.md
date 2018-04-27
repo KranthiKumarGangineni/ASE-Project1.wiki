@@ -89,7 +89,13 @@ Please find the screen shots below:
 
 ![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/Build%20screen.png)
 
-![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/project%20folder.png)
+We have created a button once the recipe details are displayed in the application as shown below:
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/AR%20button%20screenshot.jpg)
+
+On click on the button, the following output is displayed on the screen.
+![](https://github.com/KranthiKumarGangineni/ASE-Project1/blob/master/Project-Increment3/Documentation/AR%20output.jpg)
+
+we have successfully implemented Augmented Reality. 
 
 **Twitter Hashtags**
 
